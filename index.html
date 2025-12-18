@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>試合決行判定</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+
+
+<div class="form-container">
+  <label>日付: <input type="date" id="gameDate"></label>
+  <label>球場:
+    <select id="stadium">
+      <option value="tokyo">東京ドーム</option>
+      <option value="osaka">大阪ドーム</option>
+      <option value="nagoya">ナゴヤドーム</option>
+    </select>
+  </label>
+  <button id="checkBtn">判定する</button>
+</div>
+
+<div class="card-container">
+  <!-- 判定カード -->
+  <div class="card decision-card">
+    <h2>判定結果</h2>
+    <p id="decision"></p>
+  </div>
+  <!-- 天気カード -->
+  <div class="card weather-card">
+    <h2>天気情報</h2>
+    <p>気温: <span id="temp"></span>℃</p>
+    <p>降水確率: <span id="pop"></span>%</p>
+    <p>天気: <span id="weather"></span></p>
+  </div>
+  <!-- 参加者カード -->
+  <div class="card participants-card">
+    <h2>参加者情報</h2>
+    <ul id="participants"></ul>
+    <p>参加人数: <span id="count"></span>人</p>
+  </div>
+
+</div>
+
+
+
+
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <script src="js/api.js"></script>
+
+</body>
+
+</html>
